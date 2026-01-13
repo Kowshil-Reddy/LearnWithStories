@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Generated outputs
+assets/
+scene_audio_*.wav
+kids_explainer.mp4
+kids_explainerTEMP_*.mp4
+
+# OS
+Thumbs.db
+.DS_Store
